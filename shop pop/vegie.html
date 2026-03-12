@@ -1,0 +1,249 @@
+<html>
+    <title>GROCERY</title>
+    <head>
+        <style>
+            body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7fc;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            background-color: #f8f8f8;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #0046ad;
+            font-size: 70px;
+            text-align: center;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .navbar {
+            background: linear-gradient(90deg, #003c8f, #004aad);
+            display: flex;
+            justify-content: center;
+            padding: 14px 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .menu-item {
+            position: relative;
+            margin: 0 20px;
+        }
+
+        .menu-item > a {
+            text-decoration: none;
+            font-size: 17px;
+            color: white;
+            padding: 10px 15px;
+            display: block;
+            transition: 0.3s ease;
+            font-weight: 500;
+        }
+
+        .menu-item > a:hover {
+            color: #ffeb3b;
+            transform: scale(1.05);
+        }
+
+        .dropdown {
+            position: absolute;
+            top: 48px;
+            left: 0;
+            list-style: none;
+            background-color: white;
+            padding: 0;
+            margin: 0;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+            display: none;
+            min-width: 220px;
+            border-radius: 6px;
+        }
+
+        .dropdown li a {
+            display: block;
+            padding: 12px 18px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .menu-item:hover .dropdown {
+            display: block;
+        }
+
+        .classification {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 25px;
+            margin: 20px;
+            border-radius: 8px;
+            justify-content: center;
+            background-color: #b4d3fa;
+        }
+
+        .items1 {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s ease;
+        }
+
+        .items1:hover {
+            transform: scale(1.05);
+        }
+
+        .items1 img {
+            height: 160px;
+            width: 160px;
+            border-radius: 6px;
+        }
+
+        .desc {
+            background:#4682B4;
+            padding: 15px;
+            border-radius: 10px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .price {
+            background:#7ea599;
+            padding: 6px;
+            border-radius: 6px;
+            margin-top: 5px;
+        }
+
+        .p_id {
+            background:#f0f0f0;
+            color:black;
+            padding: 6px;
+            border-radius: 6px;
+            margin-top: 5px;
+        }
+
+        footer {
+            background-color: #003c8f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+        </style>
+    </head>
+
+<body>
+
+<header>
+     <HEADER>
+    <h1 align="center" >
+    <a href="page-1.html"><img src="logo.png"  height="150px" width="200px"></a>
+    </h1>
+    <div class="head">           
+        <h2 style="color :black"><marquee>| Welcome to the official site of ultimate E-shopping platform  | SHOP POP | WE ARE AVAILABLE ALL OVER FOR YOU 24/7|</marquee></h2>
+    </div>
+    </HEADER>
+</header>
+
+<nav class="navbar" align="center">
+        <section class="menu-item">
+            <a href="page-1.html">HOME</a>
+        </section>
+        <section class="menu-item">
+            <a href="#CONTACT">CONTACT</a>
+            <ul class="dropdown">
+                <li><a href="#">EMAIL</a></li>
+                <li><a href="#">CONTACT NUMBER</a></li>
+                <li><a href="#">ENQUIERY NUMBER</a></li>  
+            </ul>
+        </section>
+        <section class="menu-item">
+            <a href="#men">CART</a>
+            <ul class="dropdown">
+                <li><a href="#">WISHLIST </a></li>
+                <li><a href="mycart.html">MY CART </a></li>
+            </ul>
+        </section>
+        <section class="menu-item">
+            <a href="#about">ABOUT</a>
+            <ul class="dropdown">
+                <li><a href="#">HISTORY </a></li>
+                <li><a href="#">DESIGNED BY</a></li>
+                <li><a href="#">MY CART </a></li>
+            </ul>
+        </section>
+        <section class="menu-item">
+            <a href="#contact">SPECIAL OFFERS</a>
+        </section>
+        <section class="menu-item">
+            <a href="#address">MEMBERSHIP </a>
+        </section>
+        <section class="menu-item">
+            <a href="loginpage.html">LOG-IN</a>
+        </section>
+    </nav>
+
+<div class="classification">
+
+    <div class="items1">
+        <img src="https://th.bing.com/th/id/OIP.5_CpIOI5A_vQnhZo_eXFEAHaE7?w=224&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="desc">
+            <p>Fresh Tomatoes (1kg)</p>
+            <p class="p_id">P_ID-V001</p>
+            <p class="price">Rs.40</p>
+        </div>
+    </div>
+
+    <div class="items1">
+        <img src="https://th.bing.com/th/id/OIP.xdxwjQ_mSva9hgccLToezgHaE9?w=284&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="desc">
+            <p>Organic Potatoes (1kg)</p>
+            <p class="p_id">P_ID-V002</p>
+            <p class="price">Rs.35</p>
+        </div>
+    </div>
+
+    <div class="items1">
+        <img src="https://th.bing.com/th/id/OIP.fyc8KbhhKksfo3p0W6blvAHaEt?w=283&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="desc">
+            <p>Fresh Onions (1kg)</p>
+            <p class="p_id">P_ID-V003</p>
+            <p class="price">Rs.45</p>
+        </div>
+    </div>
+
+    <div class="items1">
+        <img src="https://th.bing.com/th/id/OIP.kpadQepa0rdVegYOf7F_5wAAAA?w=184&h=190&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="desc">
+            <p>Green Capsicum (500g)</p>
+            <p class="p_id">P_ID-V004</p>
+            <p class="price">Rs.30</p>
+        </div>
+    </div>
+
+    <div class="items1">
+        <img src="https://th.bing.com/th/id/OIP.XyWdR2Y-evtyArYy-Hz3xgHaHa?w=167&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="desc">
+            <p>Fresh Carrots (1kg)</p>
+            <p class="p_id">P_ID-V005</p>
+            <p class="price">Rs.50</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2025 SHOP POP</p>
+    <p>Developed by Divyansh singhal</p>
+</footer>
+
+</body>
+</html>
